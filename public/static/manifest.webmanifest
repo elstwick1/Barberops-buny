@@ -1,0 +1,11 @@
+{
+  "name": "BarberOps — Buny Barber Shop",
+  "short_name": "BarberOps",
+  "start_url": "/app",
+  "display": "standalone",
+  "background_color": "#f5f2ec",
+  "theme_color": "#1f2937",
+  "icons": [
+    { "src": "/static/icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

@@ -35,3 +35,9 @@ Product → Architecture → Data → UI/UX → Providers → Security → Roadm
 - **Verified**: telah diuji dengan bukti yang dapat diperiksa.
 
 Jangan menyebut fitur implemented/verified sebelum pemeriksaan kode dan pengujian nyata.
+
+## Execution artifacts
+- [Implementation Status](10-execution/IMPLEMENTATION-STATUS.md) — status per modul (Proposed/Implemented/Verified).
+- [Deployment Runbook](10-execution/DEPLOYMENT-RUNBOOK.md) — langkah deploy Cloudflare Pages + secrets.
+- [Owner Quick Start](10-execution/OWNER-QUICK-START.md) — panduan harian Owner.
+- [Changelog](10-execution/CHANGELOG.md) — riwayat perubahan.

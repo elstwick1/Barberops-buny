@@ -22,8 +22,11 @@ Dokumen ini adalah sumber acuan proyek. Jika keputusan berubah, perbarui dokumen
 - [QA & Test Plan](09-delivery/QA-TEST-PLAN.md)
 - [Risks & Open Decisions](09-delivery/RISKS-OPEN-DECISIONS.md)
 
+## Execution
+- [Genspark Master System Prompt](10-execution/GENSPARK-MASTER-SYSTEM-PROMPT.md) — instruksi utama untuk mengeksekusi full-stack pada repository ini.
+
 ## Reading order
-Product → Architecture → Data → UI/UX → Providers → Security → Roadmap → QA.
+Product → Architecture → Data → UI/UX → Providers → Security → Roadmap → QA → Execution prompt.
 
 ## Status convention
 - **Proposed**: rancangan, belum disetujui/diimplementasikan.
